@@ -195,6 +195,13 @@ section.week .eyebrow::before{background:var(--accent)}
 .postit-actions{margin-top:14px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
 .postit-actions span{font-size:13px;color:var(--muted)}
 .card-link{display:inline-block;margin-top:2px;font-size:15px;font-weight:600}
+/* Ebeveyn notları */
+.notes{margin-top:22px;display:grid;gap:16px;max-width:680px}
+.note-item{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:8px}
+.note-item .tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);font-weight:700}
+.note-item h3{margin:0;font-size:21px}
+.note-item p{margin:0;color:var(--muted)}
+.note-item .postit-actions{margin-top:6px}
 /* Yatma kartı */
 .yk-img{display:block;margin-top:16px;width:100%;max-width:640px;height:auto;border-radius:12px}
 .yk-steps{margin-top:16px;max-width:62ch;padding-left:22px;display:grid;gap:6px;color:var(--muted)}
@@ -284,6 +291,7 @@ footer .wrap{padding-block:24px}
     <a href="#gelisim">Yaşlara Göre Gelişim</a>
     <a href="#davranis">Davranışları Anlamak</a>
     <a href="#basucu-kartlari">Başucu Kartları</a>
+    <a href="#ebeveyn-notlari">Ebeveyn Notları</a>
     <a href="#on-dakika">Çocuğumla 10 Dakika</a>
     <a href="#bu-hafta">Evde Deneyin</a>
     <a href="#siddie-sinosh">Siddie &amp; Sinosh <span class="soon">Yakında</span></a>
@@ -542,6 +550,24 @@ footer .wrap{padding-block:24px}
   </div>
 </div></section>
 
+<!-- EBEVEYN NOTLARI -->
+<section data-page id="ebeveyn-notlari" class="tone-white"><div class="wrap">
+  <p class="eyebrow">Ebeveyn notları</p>
+  <h2>Okuyun, kaydedin</h2>
+  <p class="intro">Sık sorulan konular için hazırladığım kısa notlar. Açıp okuyabilir, telefonunuza kaydedebilir ya da yazdırabilirsiniz.</p>
+  <div class="notes">
+    <article class="note-item" id="sacma-istekler">
+      <span class="tag">2 sayfa · PDF</span>
+      <h3>Çocuğum neden bu kadar "saçma" şeyler istiyor?</h3>
+      <p>Muz kırıldı diye ağlamak, mavi bardak yerine kırmızıyı istemek… Bu isteklerin arkasında ne var ve o an geldiğinde adım adım neler yapabilirsiniz?</p>
+      <div class="postit-actions">
+        <a class="btn" href="indir/cocugum-neden-sacma-seyler-istiyor.pdf" target="_blank" rel="noopener">Notu aç</a>
+        <a class="btn yk-alt" href="indir/cocugum-neden-sacma-seyler-istiyor.pdf" download>İndir</a>
+      </div>
+    </article>
+  </div>
+</div></section>
+
 <!-- ÇOCUĞUMLA 10 DAKİKA -->
 <section data-page id="on-dakika" class="tone-white"><div class="wrap">
   <p class="eyebrow">Çocuğumla 10 Dakika</p>
@@ -642,7 +668,7 @@ footer .wrap{padding-block:24px}
   <h2>Merak ettiğinizi sorun</h2>
   <p class="intro">Sorularınızı Instagram'dan mesajla ya da e-postayla iletebilirsiniz. Seçilen sorular, isim paylaşılmadan Instagram'da ve bu sitede yanıtlanır.</p>
   <div class="grid2" style="margin-top:20px">
-    <div class="area"><h3>Instagram</h3><p class="hint">Mesaj olarak gönderin</p><p class="handle"><a href="https://www.instagram.com/cg.sinemozatas/" target="_blank" rel="noopener">@cg.sinemozatas</a></p></div>
+    <div class="area"><h3>Instagram</h3><p class="hint">Mesaj olarak gönderin</p><p class="handle"><a href="https://www.instagram.com/cgsinemozatas/" target="_blank" rel="noopener">@cgsinemozatas</a></p></div>
     <div class="area"><h3>E-posta</h3><p class="hint">Konu satırına "Soru" yazın</p><p class="handle"><a href="mailto:cgsinemozatas@gmail.com?subject=Soru">cgsinemozatas@gmail.com</a></p></div>
   </div>
   <div class="note" style="max-width:62ch">
@@ -682,9 +708,9 @@ footer .wrap{padding-block:24px}
   <h2>Bana ulaşın</h2>
   <p class="intro">Sorularınız ve danışmanlık talepleriniz için bana ulaşabilirsiniz.</p>
   <div class="grid3" style="margin-top:20px">
-    <div class="area"><h3>Instagram</h3><p class="hint">Güncel içerikler ve mesajlar</p><p class="handle"><a href="https://www.instagram.com/cg.sinemozatas/" target="_blank" rel="noopener">@cg.sinemozatas</a></p></div>
+    <div class="area"><h3>Instagram</h3><p class="hint">Güncel içerikler ve mesajlar</p><p class="handle"><a href="https://www.instagram.com/cgsinemozatas/" target="_blank" rel="noopener">@cgsinemozatas</a></p></div>
     <div class="area"><h3>E-posta</h3><p class="hint">Sorular ve randevu talepleri</p><p class="handle"><a href="mailto:cgsinemozatas@gmail.com">cgsinemozatas@gmail.com</a></p></div>
-    <div class="area"><h3>Danışmanlık</h3><p class="hint">Görüşme biçimi</p><p class="handle">Online ve yüz yüze</p><p class="hint" style="margin-top:6px">Randevu: <a href="mailto:cgsinemozatas@gmail.com">e-posta</a> · <a href="https://www.instagram.com/cg.sinemozatas/" target="_blank" rel="noopener">Instagram</a></p></div>
+    <div class="area"><h3>Danışmanlık</h3><p class="hint">Görüşme biçimi</p><p class="handle">Online ve yüz yüze</p><p class="hint" style="margin-top:6px">Randevu: <a href="mailto:cgsinemozatas@gmail.com">e-posta</a> · <a href="https://www.instagram.com/cgsinemozatas/" target="_blank" rel="noopener">Instagram</a></p></div>
   </div>
 </div></section>
 </main>
